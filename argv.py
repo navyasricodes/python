@@ -14,3 +14,16 @@ import sys
 num = int(sys.argv[1])
 cube=num**3
 print("cube of the number is:",cube)
+
+#sys.version
+import sys
+print(sys.version)
+
+#sys.platform
+import sys
+print(sys.platform)
+
+
+#sys.path
+import sys
+print(sys.path)
