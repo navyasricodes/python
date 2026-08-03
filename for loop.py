@@ -1,11 +1,11 @@
-#for i in range(1,201):
-   # print(i)
+for i in range(1,201):
+    print(i)
 
 
 #Even numbers
-#for i in range(2, 200, 4):
-   #if i % 2 == 0:
-      #print(i)
+for i in range(2, 200, 4):
+   if i % 2 == 0:
+      print(i)
 
 
 
@@ -13,10 +13,10 @@
 
 
 # Even numbers which is not divisible by 3
-#for i in range(1,201):
-   #if i%2==0:
-      #if i%3!=0:
-         #print(i)
+for i in range(1,201):
+   if i%2==0:
+      if i%3!=0:
+         print(i)
 
 
 
