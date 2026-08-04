@@ -1,10 +1,10 @@
 n = 2
-while n <= 100:
+while n <= 10:
     i = 2
     while i < n:
-        if i == n:
-            print(i)
-        if n % 1 == 0:
+        if n % i == 0:
             break
         i = i + 1
-        n = n + 1
+    if i == n:
+        print(n)
+    n = n + 1
