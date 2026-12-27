@@ -1,3 +1,7 @@
-a  = "100"
-num = int(a)
-print(num + 50)
+
+#convert float into integer
+num = 62.57
+a = int(num)
+print(a)
+print(type(num))
+print(type(a))
